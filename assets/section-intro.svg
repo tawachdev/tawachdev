@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="What Mohamed does. Full-stack web: TypeScript, React, Next.js, Astro, PostgreSQL. AI engineering: agents with tool calling, human approval before any write, OpenAI, Anthropic and Gemini. Systems: Rust, WebAssembly, Cloudflare Workers. End to end: schema, API, UI, tests, CI, deploy. Open to remote roles, contracts and freelance.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="What Mohamed does. Full-stack web: TypeScript, React, Next.js, Astro, PostgreSQL. AI engineering: agents with tool calling, human approval before any write, OpenAI, Anthropic and Gemini. Native and systems: Swift for Mac and iPhone, Rust, WebAssembly, Python. End to end: schema, API, UI, tests, CI, deploy. Open to remote roles, contracts and freelance.">
   <style>
     svg { --glass: rgba(255,255,255,0.60); --glass-line: rgba(15,23,42,0.12); --strong: #0F1B2D; --body: #33475C; --muted: #64748B; --blue: #0284C7; --rose: #E11D48; --amber: #B45309; --purple: #7C3AED; --green: #16A34A; }
     @media (prefers-color-scheme: dark) { svg { --glass: rgba(9,17,32,0.55); --glass-line: rgba(148,163,184,0.16); --strong: #E5EDF5; --body: #C9D4E0; --muted: #8B98A9; --blue: #38BDF8; --rose: #F43F5E; --amber: #FBBF24; --purple: #A78BFA; --green: #22C55E; } }
@@ -21,8 +21,8 @@
   <text x="260" y="116" class="mono body">agents with tool calling · human approval before any write · OpenAI, Anthropic, Gemini</text>
 
   <text x="60" y="146" class="mono amber">▸</text>
-  <text x="80" y="146" class="mono strong label">Systems</text>
-  <text x="260" y="146" class="mono body">Rust · WebAssembly · Cloudflare Workers</text>
+  <text x="80" y="146" class="mono strong label">Native, systems</text>
+  <text x="260" y="146" class="mono body">Swift for Mac and iPhone · Rust · WebAssembly · Python</text>
 
   <text x="60" y="176" class="mono purple">▸</text>
   <text x="80" y="176" class="mono strong label">End to end</text>

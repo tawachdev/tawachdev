@@ -8,26 +8,26 @@
 
 <div align="center">
 
-<img src="./assets/section-intro.svg" width="100%" alt="What Mohamed does. Full-stack web: TypeScript, React, Next.js, Astro, PostgreSQL. AI engineering: agents with tool calling, human approval before any write, OpenAI, Anthropic and Gemini. Systems: Rust, WebAssembly, Cloudflare Workers. End to end: schema, API, UI, tests, CI, deploy. Open to remote roles, contracts and freelance." />
+<img src="./assets/section-intro.svg" width="100%" alt="What Mohamed does. Full-stack web: TypeScript, React, Next.js, Astro, PostgreSQL. AI engineering: agents with tool calling, human approval before any write, OpenAI, Anthropic and Gemini. Native and systems: Swift for Mac and iPhone, Rust, WebAssembly, Python. End to end: schema, API, UI, tests, CI, deploy. Open to remote roles, contracts and freelance." />
 
 </div>
 
-## What I have shipped
+## What I build
 
-- **[agent-gate](https://github.com/tawachdev/agent-gate)**: open-source library on npm (`@tawachdev/agent-gate`). Your AI agent reads freely, and every write waits for a signed, single-use confirmation from the user.
-- **[Diyafat Pam](https://diyafatpam.com)**: direct booking and operations system for an aparthotel and cafe in Khenifra, live with a real client. Bookings, reception, Stripe and CMI payments, accounting. PostgreSQL itself refuses a double booking, a payment can't be counted twice, and payment history can't be edited.
-- **[mimon](https://github.com/tawachdev/cli-agent)**: terminal AI coding agent on npm (`mimon-cli`). OpenAI, Anthropic and Gemini, 317 tests.
-- **[Matopeli](https://github.com/tawachdev/matopeli)**: Snake in Rust and WebAssembly, works offline.
+- **Software that runs real businesses.** Booking, reception, payments and accounting for hotels, a car dealership and a tutoring center. One codebase can serve many clients, each kept apart. The database itself refuses a double booking or a payment counted twice. Live at [Diyafat Pam](https://diyafatpam.com).
+- **AI agents that stay under control.** A terminal coding agent that works with OpenAI, Anthropic and Gemini ([mimon](https://github.com/tawachdev/cli-agent)), and an open-source library that makes every agent write wait for a person's yes ([agent-gate](https://github.com/tawachdev/agent-gate)).
+- **Native apps for Mac and iPhone.** An app that turns the iPhone into a trackpad and laser pointer for the Mac, and a menu bar app that hides you from a video call when you raise your palm.
+- **Web that works offline and runs fast.** Installable apps for expenses and invoices, Rust compiled to WebAssembly ([Matopeli](https://github.com/tawachdev/matopeli)), and 3D in the browser.
 
 ## Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,postgres,tailwind,astro,rust,threejs,cloudflare,vercel,docker&perline=12" alt="TypeScript, React, Next.js, Node.js, PostgreSQL, Tailwind CSS, Astro, Rust, Three.js, Cloudflare, Vercel, Docker" />
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,postgres,tailwind,astro,swift,rust,py,threejs,cloudflare,vercel,docker&perline=7" alt="TypeScript, React, Next.js, Node.js, PostgreSQL, Tailwind CSS, Astro, Swift, Rust, Python, Three.js, Cloudflare, Vercel, Docker" />
 
 </div>
 
-Also in production: Drizzle · Neon · Stripe · Zod · Hono · Pusher · WebAuthn · Vitest · Playwright.
+Also in production: Drizzle · Prisma · Neon · Stripe · Zod · Hono · Pusher · WebAuthn · Vitest · Playwright.
 
 Daily work on top of these: auth and roles · payments and webhooks · multi-tenancy · audit logs · realtime · AI agents and tool calling.
 
