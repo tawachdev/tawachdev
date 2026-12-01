@@ -24,6 +24,7 @@
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,postgres,tailwind,astro,swift,rust,py,threejs,cloudflare,vercel,docker&perline=7" alt="TypeScript, React, Next.js, Node.js, PostgreSQL, Tailwind CSS, Astro, Swift, Rust, Python, Three.js, Cloudflare, Vercel, Docker" />
+<br/><br/>
 
 </div>
 
