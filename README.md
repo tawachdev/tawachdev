@@ -14,7 +14,7 @@
 
 ## What I build
 
-- **Software that runs real businesses.** Booking, reception, payments and accounting for hotels, a car dealership and a tutoring center. One codebase can serve many clients, each kept apart. The database itself refuses a double booking or a payment counted twice. Live at [Diyafat Pam](https://diyafatpam.com).
+- **Software built for real businesses.** I find where a business loses time, money or trust, then build the system that stops it. For an aparthotel: one app for bookings, check-in and accounting that replaced the paper register, live at [Diyafat Pam](https://diyafatpam.com), plus card payments built so that two guests paying for the same apartment at the same second never means two charges. For a car dealership: live inventory, test-drive booking and 3D views of the cars. For tutoring centers: timetables that refuse a clash, QR attendance and numbered receipts.
 - **AI agents that stay under control.** A terminal coding agent that works with OpenAI, Anthropic and Gemini ([mimon](https://github.com/tawachdev/cli-agent)), and an open-source library that makes every agent write wait for a person's yes ([agent-gate](https://github.com/tawachdev/agent-gate)).
 - **Native apps for Mac and iPhone.** An app that turns the iPhone into a trackpad and laser pointer for the Mac, and a menu bar app that hides you from a video call when you raise your palm.
 - **Web that works offline and runs fast.** Installable apps for expenses and invoices, Rust compiled to WebAssembly ([Matopeli](https://github.com/tawachdev/matopeli)), and 3D in the browser.
